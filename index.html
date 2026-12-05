@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A simple task manager that saves tasks in your browser.">
+<title>TaskFlow — To-Do List</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<main class="app-shell">
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">✓</span> TaskFlow</a><span class="saved-label">● Saved on this device</span></header>
+<section class="intro"><p class="eyebrow">YOUR DAY, UNDER CONTROL</p><h1>Make today <span>count.</span></h1><p class="subtitle">A little progress each day adds up to big results.</p></section>
+<section class="todo-card" aria-label="Task manager">
+<form id="form" class="task-form"><label class="sr-only" for="text">Enter a task</label><input id="text" type="text" placeholder="What needs to get done?" maxlength="120" autocomplete="off"><button class="add-button" type="submit">＋ Add task</button></form>
+<div class="summary-row"><div><h2>My tasks</h2><p id="count" class="count">0 tasks left</p></div><button id="clear-completed" class="clear-button" type="button">Clear completed</button></div>
+<nav class="filters" aria-label="Filter tasks"><button class="filter active" type="button" data-filter="all" aria-pressed="true">All <span id="all-count">0</span></button><button class="filter" type="button" data-filter="active" aria-pressed="false">Active</button><button class="filter" type="button" data-filter="done" aria-pressed="false">Done</button></nav>
+<ul id="list" class="task-list" aria-live="polite"></ul><div id="empty-state" class="empty-state"><div class="empty-icon">✦</div><h3>Nothing on your list yet</h3><p>Add your first task and make it happen.</p></div>
+</section>
+<footer class="footer"><span>Built with focus & JavaScript</span><span>Tasks stay in your browser · <span id="year"></span></span></footer>
+</main></body></html>
